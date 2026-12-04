@@ -62,7 +62,7 @@ cat ~/.ssh/id_ed25519.pub
 
 2. **Make a local copy of the git repo**
 ```powershell
-cd ~\Documents
+cd ~\where\you\want\the\repo
 git clone --recurse-submodules git@github.com:adrianaabassett/BYU-capstone-pipe.git
 cd BYU-capstone-pipe
 
