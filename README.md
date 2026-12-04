@@ -78,7 +78,7 @@ git config --local core.hooksPath .githooks/
 
 4. **Set up the project environment**
 * Create your `src/env.py` file following the instructions in `src/env.py.md`.
-* Ensure you are in the root repository folder (`BYU-capstone-pipe`), then install the dependencies:
+* Ensure you are in the root repository folder (`BYU-capstone-pipe`), then install the dependencies(you may need to install uv):
 ```powershell
 uv sync
 
